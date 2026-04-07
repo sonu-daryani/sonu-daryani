@@ -1,4 +1,5 @@
-![MasterHead](<img width="2135" height="736" alt="image" src="https://github.com/user-attachments/assets/5f8c8bbe-421b-4319-a7f7-6e07b8f12d86" />)
+<img width="2135" height="736" alt="image" src="https://github.com/user-attachments/assets/a8f7fed1-8b3a-422c-b572-9ec33a6c0da5" />
+
 <h1 align="center">Hi 👋, I'm Sonu Daryani</h1>
 <h3 align="center">Senior Front-end Engineer | Full Stack Developer from India</h3>
 <img align="right" alt="Coding" width="300" src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">

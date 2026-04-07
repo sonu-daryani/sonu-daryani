@@ -1,4 +1,4 @@
-![MasterHead](https://github.com/sonu7524/sonu7524/blob/main/E6v0ci8Hha0K_1584_396.png)
+![MasterHead](<img width="2135" height="736" alt="image" src="https://github.com/user-attachments/assets/5f8c8bbe-421b-4319-a7f7-6e07b8f12d86" />)
 <h1 align="center">Hi 👋, I'm Sonu Daryani</h1>
 <h3 align="center">Senior Front-end Engineer | Full Stack Developer from India</h3>
 <img align="right" alt="Coding" width="300" src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">

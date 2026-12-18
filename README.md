@@ -15,7 +15,7 @@ I have about four years of experience building SaaS products and AI features: Re
 | --- | --- |
 | [![Portfolio](assets/portfolio.png)](https://sonu-daryani-portfolio.vercel.app/)<br>**[Portfolio](https://github.com/sonu-daryani/portfolio)**<br>Next.js, Three.js, AI chat that answers from my profile | [![StreamFlix](assets/streamflix.png)](https://streamflix-nu-nine.vercel.app)<br>**[StreamFlix](https://github.com/sonu-daryani/streamflix)**<br>Streaming app with a CMS, HLS and DASH playback |
 | [![Wearo](assets/wearo-ecommerce.png)](https://wearo-ecommerce.vercel.app)<br>**[Wearo storefront](https://github.com/sonu-daryani/wearo-ecommerce)** and **[admin](https://github.com/sonu-daryani/wearo-ecommerce-admin)**<br>Next.js, Prisma, three payment providers | [![Yarn Stories](assets/yarn-stories.png)](https://yarn-stories.vercel.app)<br>**[Yarn Stories](https://github.com/sonu-daryani/yarn-stories)**<br>Shop for a handmade crochet business, server-priced orders |
-| [![Zencarta](assets/zenxacart.png)](https://zenxacart.vercel.app)<br>**[Zencarta](https://github.com/sonu-daryani/zenxacart)**<br>Storefront with Stripe and PayPal | [![hls-react-player](assets/react-stream-player.png)](https://quiet-maamoul-ca11c6.netlify.app/#player)<br>**[hls-react-player](https://github.com/sonu-daryani/react-stream-player)**<br>React player for MP4, HLS and DASH |
+| [![BlockVision](assets/blockvision.png)](https://blockvision-sage.vercel.app)<br>**[BlockVision](https://github.com/sonu-daryani/blockvision)**<br>Angular trading desk: live Binance prices, six chart types, AI indicators | [![hls-react-player](assets/react-stream-player.png)](https://quiet-maamoul-ca11c6.netlify.app/#player)<br>**[hls-react-player](https://github.com/sonu-daryani/react-stream-player)**<br>React player for MP4, HLS and DASH |
 | [![Agent Run Panel](assets/jcurvelq.png)](https://jcurvel-q.vercel.app)<br>**[Agent Run Panel](https://github.com/sonu-daryani/jcurvelq)**<br>Replays an AI agent run from fixtures | [![TrackCryptoPro](assets/crypto.png)](https://crypto-tracking-react-app.vercel.app/)<br>**[TrackCryptoPro](https://github.com/sonu-daryani/crypto-tracking-react-app)**<br>Live crypto prices, watchlist and comparison |
 
 Each repo has a README with a screenshot tour, a mobile view, the stack and how to run it.
@@ -25,7 +25,6 @@ Each repo has a README with a screenshot tour, a mobile view, the stack and how 
 - [document_parser_ai_bot](https://github.com/sonu-daryani/document_parser_ai_bot): upload PDFs and chat with them (Flask, FAISS, OpenAI, Nx monorepo)
 - [job_summary_generator](https://github.com/sonu-daryani/job_summary_generator): turns bullet points into a job summary (FastAPI, Llama or Hugging Face)
 - [openAI_chatbot_assesstant](https://github.com/sonu-daryani/openAI_chatbot_assesstant): small Flask and Tailwind chat UI on the OpenAI API
-- [blockvision](https://github.com/sonu-daryani/blockvision): Angular trading desk with live Binance streams and AI indicators
 
 ## Tools I use
 
